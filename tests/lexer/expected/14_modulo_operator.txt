@@ -1,0 +1,4 @@
+<TOK_IDENTIFIER, "x", linha=1>
+<TOK_PERCENT, "%", linha=1>
+<TOK_NUMBER, "2", linha=1>
+<TOK_EOF, "", linha=2>

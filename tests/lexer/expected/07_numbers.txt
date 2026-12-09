@@ -1,0 +1,6 @@
+<TOK_NUMBER, "42", linha=1>
+<TOK_NUMBER, "3.14", linha=1>
+<TOK_NUMBER, "0", linha=1>
+<TOK_NUMBER, "100", linha=1>
+<TOK_NUMBER, "9.99", linha=1>
+<TOK_EOF, "", linha=2>

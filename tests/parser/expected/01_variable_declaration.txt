@@ -1,0 +1,3 @@
+Programa
+└── DeclVar nome=x tipo=int
+    └── Numero valor=5

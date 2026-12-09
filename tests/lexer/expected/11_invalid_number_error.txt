@@ -1,0 +1,1 @@
+<TOK_ERROR, "Literal numérico inválido.", linha=1>

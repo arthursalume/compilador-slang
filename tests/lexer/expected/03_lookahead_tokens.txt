@@ -1,0 +1,8 @@
+<TOK_ASSIGN, "=", linha=1>
+<TOK_EQ, "==", linha=1>
+<TOK_BANG_EQ, "!=", linha=1>
+<TOK_LT, "<", linha=1>
+<TOK_LT_EQ, "<=", linha=1>
+<TOK_GT, ">", linha=1>
+<TOK_GT_EQ, ">=", linha=1>
+<TOK_EOF, "", linha=2>

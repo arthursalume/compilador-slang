@@ -1,0 +1,3 @@
+<TOK_IDENTIFIER, "x", linha=2>
+<TOK_IDENTIFIER, "y", linha=5>
+<TOK_EOF, "", linha=6>

@@ -1,0 +1,25 @@
+Programa
+└── Laco
+    ├── Condicao
+    │   └── Binario op=<
+    │       ├── Identificador nome=x
+    │       └── Numero valor=10
+    └── Bloco
+        ├── Se
+        │   ├── Condicao
+        │   │   └── Binario op===
+        │   │       ├── Binario op=%
+        │   │       │   ├── Identificador nome=x
+        │   │       │   └── Numero valor=2
+        │   │       └── Numero valor=0
+        │   └── Entao
+        │       └── Bloco
+        │           ├── Atrib nome=x
+        │           │   └── Binario op=+
+        │           │       ├── Identificador nome=x
+        │           │       └── Numero valor=1
+        │           └── Continua
+        └── Atrib nome=x
+            └── Binario op=+
+                ├── Identificador nome=x
+                └── Numero valor=1

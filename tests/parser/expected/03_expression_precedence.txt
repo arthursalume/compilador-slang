@@ -1,0 +1,11 @@
+Programa
+└── DeclVar nome=result tipo=bool
+    └── Binario op=or
+        ├── Binario op===
+        │   ├── Binario op=+
+        │   │   ├── Numero valor=1
+        │   │   └── Binario op=*
+        │   │       ├── Numero valor=2
+        │   │       └── Numero valor=3
+        │   └── Numero valor=7
+        └── Booleano valor=false

@@ -1,0 +1,5 @@
+<TOK_PLUS, "+", linha=1>
+<TOK_MINUS, "-", linha=1>
+<TOK_STAR, "*", linha=1>
+<TOK_SLASH, "/", linha=1>
+<TOK_EOF, "", linha=2>

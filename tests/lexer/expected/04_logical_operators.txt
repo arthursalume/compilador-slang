@@ -1,0 +1,8 @@
+<TOK_ARROW, "->", linha=1>
+<TOK_NOT, "!", linha=2>
+<TOK_AND, "&&", linha=2>
+<TOK_OR, "||", linha=2>
+<TOK_AND, "and", linha=3>
+<TOK_OR, "or", linha=3>
+<TOK_NOT, "not", linha=3>
+<TOK_EOF, "", linha=4>

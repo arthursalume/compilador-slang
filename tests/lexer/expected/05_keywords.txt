@@ -1,0 +1,16 @@
+<TOK_KW_IF, "if", linha=1>
+<TOK_KW_ELSE, "else", linha=1>
+<TOK_KW_LOOP, "loop", linha=1>
+<TOK_KW_BREAK, "break", linha=1>
+<TOK_KW_CONTINUE, "continue", linha=1>
+<TOK_KW_RETURN, "return", linha=1>
+<TOK_KW_FN, "fn", linha=1>
+<TOK_KW_VOID, "void", linha=1>
+<TOK_KW_INT, "int", linha=1>
+<TOK_KW_FLOAT, "float", linha=1>
+<TOK_KW_BOOL, "bool", linha=1>
+<TOK_KW_CHAR, "char", linha=1>
+<TOK_KW_STRING, "string", linha=1>
+<TOK_KW_TRUE, "true", linha=1>
+<TOK_KW_FALSE, "false", linha=1>
+<TOK_EOF, "", linha=2>

@@ -1,0 +1,8 @@
+<TOK_LPAREN, "(", linha=1>
+<TOK_RPAREN, ")", linha=1>
+<TOK_LBRACE, "{", linha=1>
+<TOK_RBRACE, "}", linha=1>
+<TOK_SEMICOLON, ";", linha=1>
+<TOK_COMMA, ",", linha=1>
+<TOK_COLON, ":", linha=1>
+<TOK_EOF, "", linha=2>

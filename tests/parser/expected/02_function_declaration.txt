@@ -1,0 +1,9 @@
+Programa
+└── Funcao nome=add retorno=int
+    ├── Parametro nome=a tipo=int
+    ├── Parametro nome=b tipo=int
+    └── Bloco
+        └── Retorno
+            └── Binario op=+
+                ├── Identificador nome=a
+                └── Identificador nome=b

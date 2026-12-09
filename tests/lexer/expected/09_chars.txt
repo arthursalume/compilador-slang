@@ -1,0 +1,4 @@
+<TOK_CHAR, "'a'", linha=1>
+<TOK_CHAR, "'z'", linha=1>
+<TOK_CHAR, "'A'", linha=1>
+<TOK_EOF, "", linha=2>

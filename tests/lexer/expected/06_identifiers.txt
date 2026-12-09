@@ -1,0 +1,7 @@
+<TOK_IDENTIFIER, "myVar", linha=1>
+<TOK_IDENTIFIER, "_private", linha=1>
+<TOK_IDENTIFIER, "x123", linha=1>
+<TOK_IDENTIFIER, "ifValue", linha=1>
+<TOK_IDENTIFIER, "loopCount", linha=1>
+<TOK_IDENTIFIER, "returnValue", linha=1>
+<TOK_EOF, "", linha=2>

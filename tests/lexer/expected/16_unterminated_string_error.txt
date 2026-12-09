@@ -1,0 +1,1 @@
+<TOK_ERROR, "String não terminada.", linha=2>

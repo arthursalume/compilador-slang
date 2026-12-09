@@ -1,0 +1,5 @@
+<TOK_STRING, ""Olá, mundo"", linha=1>
+<TOK_STRING, ""Compiladores"", linha=1>
+<TOK_STRING, """", linha=1>
+<TOK_STRING, ""linha1\nlinha2"", linha=1>
+<TOK_EOF, "", linha=2>

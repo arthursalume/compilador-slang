@@ -1,0 +1,1 @@
+[linha 1] Erro perto de 'int': Esperado ':' apos o nome do parametro.
